@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdate": "2026-10-14T06:57:50.037284+08:00",
+    "lastUpdate": "2026-11-08T09:51:09.197231+08:00",
     "topN": 5,
     "quote": "USDT",
     "market": "futures"
@@ -9463,6 +9463,98 @@
       "pct": -18.88,
       "price": 0.2253,
       "firstSeen": "06:57:50",
+      "rank": 5,
+      "type": "loser",
+      "market": "futures"
+    }
+  ],
+  "2026-11-08": [
+    {
+      "symbol": "IDOLUSDT",
+      "pct": 34.34,
+      "price": 0.033347,
+      "firstSeen": "09:51:09",
+      "rank": 1,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "KOMAUSDT",
+      "pct": 29.99,
+      "price": 0.016802,
+      "firstSeen": "09:51:09",
+      "rank": 2,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "AINUSDT",
+      "pct": 15.14,
+      "price": 0.14316,
+      "firstSeen": "09:51:09",
+      "rank": 3,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "AIOTUSDT",
+      "pct": 14.6,
+      "price": 0.11683,
+      "firstSeen": "09:51:09",
+      "rank": 4,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "METUSDT",
+      "pct": 14.2,
+      "price": 0.3201,
+      "firstSeen": "09:51:09",
+      "rank": 5,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "UAIUSDT",
+      "pct": -42.6,
+      "price": 0.083,
+      "firstSeen": "09:51:09",
+      "rank": 1,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "ARXUSDT",
+      "pct": -16.02,
+      "price": 0.2065,
+      "firstSeen": "09:51:09",
+      "rank": 2,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "JCTUSDT",
+      "pct": -15.52,
+      "price": 0.002781,
+      "firstSeen": "09:51:09",
+      "rank": 3,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "PONSUSDT",
+      "pct": -13.05,
+      "price": 0.1719,
+      "firstSeen": "09:51:09",
+      "rank": 4,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "YBUSDT",
+      "pct": -12.25,
+      "price": 0.04991,
+      "firstSeen": "09:51:09",
       "rank": 5,
       "type": "loser",
       "market": "futures"
