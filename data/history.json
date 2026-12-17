@@ -1,8 +1,9 @@
 {
   "_meta": {
-    "lastUpdate": "2026-12-07T14:28:33.146Z",
+    "lastUpdate": "2026-12-17T08:02:49.200271+08:00",
     "topN": 5,
-    "quote": "USDT"
+    "quote": "USDT",
+    "market": "futures"
   },
   "2026-06-22": [
     {
@@ -6051,7 +6052,7 @@
     {
       "symbol": "1000SATSUSDT",
       "pct": 29.54,
-      "price": 0.00001162,
+      "price": 1.162e-05,
       "firstSeen": "20:44:32",
       "rank": 4,
       "type": "gainer",
@@ -8387,7 +8388,7 @@
     {
       "symbol": "NEIROUSDT",
       "pct": 38.27,
-      "price": 0.00008675,
+      "price": 8.675e-05,
       "firstSeen": "20:28:28",
       "rank": 2,
       "type": "gainer",
@@ -8452,7 +8453,7 @@
     {
       "symbol": "NEIROUSDT",
       "pct": 29.61,
-      "price": 0.00008593,
+      "price": 8.593e-05,
       "firstSeen": "00:50:35",
       "rank": 4,
       "type": "gainer",
@@ -9646,6 +9647,98 @@
       "pct": -19.97,
       "price": 0.006862,
       "firstSeen": "22:28:33",
+      "rank": 5,
+      "type": "loser",
+      "market": "futures"
+    }
+  ],
+  "2026-12-17": [
+    {
+      "symbol": "CLOUSDT",
+      "pct": 113.61,
+      "price": 0.06622,
+      "firstSeen": "08:02:49",
+      "rank": 1,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "GRVTUSDT",
+      "pct": 24.53,
+      "price": 0.1452,
+      "firstSeen": "08:02:49",
+      "rank": 2,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "BASEDUSDT",
+      "pct": 21.47,
+      "price": 0.05985,
+      "firstSeen": "08:02:49",
+      "rank": 3,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "JELLYJELLYUSDT",
+      "pct": 20.61,
+      "price": 0.06782,
+      "firstSeen": "08:02:49",
+      "rank": 4,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "TRUTHUSDT",
+      "pct": 19.31,
+      "price": 0.007532,
+      "firstSeen": "08:02:49",
+      "rank": 5,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "LYNUSDT",
+      "pct": -79.62,
+      "price": 0.00139,
+      "firstSeen": "08:02:49",
+      "rank": 1,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "GUAUSDT",
+      "pct": -48.76,
+      "price": 0.0033,
+      "firstSeen": "08:02:49",
+      "rank": 2,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "LUMIAUSDT",
+      "pct": -24.66,
+      "price": 0.03287,
+      "firstSeen": "08:02:49",
+      "rank": 3,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "IMXUSDT",
+      "pct": -17.3,
+      "price": 0.0698,
+      "firstSeen": "08:02:49",
+      "rank": 4,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "BLESSUSDT",
+      "pct": -10.79,
+      "price": 0.009083,
+      "firstSeen": "08:02:49",
       "rank": 5,
       "type": "loser",
       "market": "futures"
