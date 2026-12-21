@@ -1,9 +1,8 @@
 {
   "_meta": {
-    "lastUpdate": "2026-12-17T08:02:49.200271+08:00",
+    "lastUpdate": "2026-12-21T01:59:05.521Z",
     "topN": 5,
-    "quote": "USDT",
-    "market": "futures"
+    "quote": "USDT"
   },
   "2026-06-22": [
     {
@@ -6052,7 +6051,7 @@
     {
       "symbol": "1000SATSUSDT",
       "pct": 29.54,
-      "price": 1.162e-05,
+      "price": 0.00001162,
       "firstSeen": "20:44:32",
       "rank": 4,
       "type": "gainer",
@@ -8388,7 +8387,7 @@
     {
       "symbol": "NEIROUSDT",
       "pct": 38.27,
-      "price": 8.675e-05,
+      "price": 0.00008675,
       "firstSeen": "20:28:28",
       "rank": 2,
       "type": "gainer",
@@ -8453,7 +8452,7 @@
     {
       "symbol": "NEIROUSDT",
       "pct": 29.61,
-      "price": 8.593e-05,
+      "price": 0.00008593,
       "firstSeen": "00:50:35",
       "rank": 4,
       "type": "gainer",
@@ -9739,6 +9738,98 @@
       "pct": -10.79,
       "price": 0.009083,
       "firstSeen": "08:02:49",
+      "rank": 5,
+      "type": "loser",
+      "market": "futures"
+    }
+  ],
+  "2026-12-21": [
+    {
+      "symbol": "SKYAIUSDT",
+      "pct": 52.88,
+      "price": 0.10989,
+      "firstSeen": "09:59:05",
+      "rank": 1,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "STRKUSDT",
+      "pct": 21.77,
+      "price": 0.0537,
+      "firstSeen": "09:59:05",
+      "rank": 2,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "RESOLVUSDT",
+      "pct": 20.95,
+      "price": 0.01074,
+      "firstSeen": "09:59:05",
+      "rank": 3,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "POWERUSDT",
+      "pct": 18.2,
+      "price": 0.13747,
+      "firstSeen": "09:59:05",
+      "rank": 4,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "CYSUSDT",
+      "pct": 17.5,
+      "price": 0.04419,
+      "firstSeen": "09:59:05",
+      "rank": 5,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "BTWUSDT",
+      "pct": -41.29,
+      "price": 1.8156,
+      "firstSeen": "09:59:05",
+      "rank": 1,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "AKEUSDT",
+      "pct": -29.06,
+      "price": 0.0003974,
+      "firstSeen": "09:59:05",
+      "rank": 2,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "TACUSDT",
+      "pct": -27.21,
+      "price": 0.00065,
+      "firstSeen": "09:59:05",
+      "rank": 3,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "MMTUSDT",
+      "pct": -23.86,
+      "price": 0.1318,
+      "firstSeen": "09:59:05",
+      "rank": 4,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "OUSDT",
+      "pct": -17.71,
+      "price": 0.4341,
+      "firstSeen": "09:59:05",
       "rank": 5,
       "type": "loser",
       "market": "futures"
