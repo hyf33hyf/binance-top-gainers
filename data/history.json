@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdate": "2026-12-21T01:59:05.521Z",
+    "lastUpdate": "2026-12-26T04:47:00.957Z",
     "topN": 5,
     "quote": "USDT"
   },
@@ -9830,6 +9830,98 @@
       "pct": -17.71,
       "price": 0.4341,
       "firstSeen": "09:59:05",
+      "rank": 5,
+      "type": "loser",
+      "market": "futures"
+    }
+  ],
+  "2026-12-26": [
+    {
+      "symbol": "MOVEUSDT",
+      "pct": 37.21,
+      "price": 0.005015,
+      "firstSeen": "12:47:00",
+      "rank": 1,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "IDOLUSDT",
+      "pct": 22.77,
+      "price": 0.029388,
+      "firstSeen": "12:47:00",
+      "rank": 2,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "ATUSDT",
+      "pct": 21.44,
+      "price": 0.05256,
+      "firstSeen": "12:47:00",
+      "rank": 3,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "RECALLUSDT",
+      "pct": 18.84,
+      "price": 0.01791,
+      "firstSeen": "12:47:00",
+      "rank": 4,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "CATIUSDT",
+      "pct": 18.46,
+      "price": 0.05217,
+      "firstSeen": "12:47:00",
+      "rank": 5,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "ICNTUSDT",
+      "pct": -16.34,
+      "price": 0.2627,
+      "firstSeen": "12:47:00",
+      "rank": 1,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "FORMUSDT",
+      "pct": -12.97,
+      "price": 0.1215,
+      "firstSeen": "12:47:00",
+      "rank": 2,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "OUSDT",
+      "pct": -11.43,
+      "price": 0.1876,
+      "firstSeen": "12:47:00",
+      "rank": 3,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "BRUSDT",
+      "pct": -10.08,
+      "price": 0.3177,
+      "firstSeen": "12:47:00",
+      "rank": 4,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "BMTUSDT",
+      "pct": -9.85,
+      "price": 0.01584,
+      "firstSeen": "12:47:00",
       "rank": 5,
       "type": "loser",
       "market": "futures"
