@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdate": "2026-12-27T05:06:52.816Z",
+    "lastUpdate": "2026-12-27T11:55:51.062Z",
     "topN": 5,
     "quote": "USDT"
   },
@@ -10014,6 +10014,42 @@
       "pct": -13,
       "price": 0.001265,
       "firstSeen": "13:06:52",
+      "rank": 5,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "BLESSUSDT",
+      "pct": 24.8,
+      "price": 0.011908,
+      "firstSeen": "19:55:51",
+      "rank": 3,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "AIOTUSDT",
+      "pct": 17.71,
+      "price": 0.04692,
+      "firstSeen": "19:55:51",
+      "rank": 4,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "SAHARAUSDT",
+      "pct": 16.15,
+      "price": 0.004624,
+      "firstSeen": "19:55:51",
+      "rank": 5,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "RECALLUSDT",
+      "pct": -11.66,
+      "price": 0.01644,
+      "firstSeen": "19:55:51",
       "rank": 5,
       "type": "loser",
       "market": "futures"
