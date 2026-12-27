@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdate": "2026-12-27T11:55:51.062Z",
+    "lastUpdate": "2026-12-27T12:53:14.841Z",
     "topN": 5,
     "quote": "USDT"
   },
@@ -10050,6 +10050,24 @@
       "pct": -11.66,
       "price": 0.01644,
       "firstSeen": "19:55:51",
+      "rank": 5,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "DYMUSDT",
+      "pct": 17.34,
+      "price": 0.009243,
+      "firstSeen": "20:53:14",
+      "rank": 5,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "COLLECTUSDT",
+      "pct": -10.46,
+      "price": 0.03279,
+      "firstSeen": "20:53:14",
       "rank": 5,
       "type": "loser",
       "market": "futures"
