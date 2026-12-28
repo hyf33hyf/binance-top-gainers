@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdate": "2026-12-28T09:54:37.603Z",
+    "lastUpdate": "2026-12-28T12:30:12.162Z",
     "topN": 5,
     "quote": "USDT"
   },
@@ -10178,6 +10178,24 @@
       "pct": -15.2,
       "price": 0.10698,
       "firstSeen": "17:46:21",
+      "rank": 5,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "TRUSTUSDT",
+      "pct": 25.17,
+      "price": 0.10424,
+      "firstSeen": "20:30:12",
+      "rank": 5,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "OUSDT",
+      "pct": -13.33,
+      "price": 0.1567,
+      "firstSeen": "20:30:12",
       "rank": 5,
       "type": "loser",
       "market": "futures"
