@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdate": "2026-12-27T12:53:14.841Z",
+    "lastUpdate": "2026-12-28T04:43:08.743Z",
     "topN": 5,
     "quote": "USDT"
   },
@@ -10068,6 +10068,98 @@
       "pct": -10.46,
       "price": 0.03279,
       "firstSeen": "20:53:14",
+      "rank": 5,
+      "type": "loser",
+      "market": "futures"
+    }
+  ],
+  "2026-12-28": [
+    {
+      "symbol": "MAGMAUSDT",
+      "pct": 48.96,
+      "price": 0.47476,
+      "firstSeen": "12:43:08",
+      "rank": 1,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "AIOTUSDT",
+      "pct": 34.74,
+      "price": 0.05441,
+      "firstSeen": "12:43:08",
+      "rank": 2,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "pct": 28.49,
+      "price": 0.009673,
+      "firstSeen": "12:43:08",
+      "rank": 3,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "BANUSDT",
+      "pct": 23.14,
+      "price": 0.05582,
+      "firstSeen": "12:43:08",
+      "rank": 4,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "BELUSDT",
+      "pct": 17.54,
+      "price": 0.09243,
+      "firstSeen": "12:43:08",
+      "rank": 5,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "BTWUSDT",
+      "pct": -25.5,
+      "price": 0.5385,
+      "firstSeen": "12:43:08",
+      "rank": 1,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "pct": -24.29,
+      "price": 0.0836,
+      "firstSeen": "12:43:08",
+      "rank": 2,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "BIGTIMEUSDT",
+      "pct": -18.76,
+      "price": 0.004447,
+      "firstSeen": "12:43:08",
+      "rank": 3,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "FFUSDT",
+      "pct": -14.99,
+      "price": 0.03415,
+      "firstSeen": "12:43:08",
+      "rank": 4,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "PLAYUSDT",
+      "pct": -13.67,
+      "price": 0.007444,
+      "firstSeen": "12:43:08",
       "rank": 5,
       "type": "loser",
       "market": "futures"
