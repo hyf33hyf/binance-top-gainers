@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdate": "2026-12-28T12:30:12.162Z",
+    "lastUpdate": "2026-12-28T13:54:37.088Z",
     "topN": 5,
     "quote": "USDT"
   },
@@ -10198,6 +10198,15 @@
       "firstSeen": "20:30:12",
       "rank": 5,
       "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "ICNTUSDT",
+      "pct": 29.95,
+      "price": 0.2712,
+      "firstSeen": "21:54:37",
+      "rank": 4,
+      "type": "gainer",
       "market": "futures"
     }
   ]
