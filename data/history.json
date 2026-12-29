@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdate": "2026-12-28T13:54:37.088Z",
+    "lastUpdate": "2026-12-29T04:00:55.711Z",
     "topN": 5,
     "quote": "USDT"
   },
@@ -10207,6 +10207,98 @@
       "firstSeen": "21:54:37",
       "rank": 4,
       "type": "gainer",
+      "market": "futures"
+    }
+  ],
+  "2026-12-29": [
+    {
+      "symbol": "MAGMAUSDT",
+      "pct": 119.5,
+      "price": 1.04427,
+      "firstSeen": "12:00:55",
+      "rank": 1,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "HOMEUSDT",
+      "pct": 44.72,
+      "price": 0.013867,
+      "firstSeen": "12:00:55",
+      "rank": 2,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "BANKUSDT",
+      "pct": 42.77,
+      "price": 0.01983,
+      "firstSeen": "12:00:55",
+      "rank": 3,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "BANUSDT",
+      "pct": 27.93,
+      "price": 0.0694,
+      "firstSeen": "12:00:55",
+      "rank": 4,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "TRUSTUSDT",
+      "pct": 27.31,
+      "price": 0.10378,
+      "firstSeen": "12:00:55",
+      "rank": 5,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "pct": -44.33,
+      "price": 0.05111,
+      "firstSeen": "12:00:55",
+      "rank": 1,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "BELUSDT",
+      "pct": -16.46,
+      "price": 0.07868,
+      "firstSeen": "12:00:55",
+      "rank": 2,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "ACHUSDT",
+      "pct": -13.96,
+      "price": 0.002441,
+      "firstSeen": "12:00:55",
+      "rank": 3,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "FFUSDT",
+      "pct": -12.34,
+      "price": 0.0302,
+      "firstSeen": "12:00:55",
+      "rank": 4,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "INITUSDT",
+      "pct": -11.81,
+      "price": 0.15991,
+      "firstSeen": "12:00:55",
+      "rank": 5,
+      "type": "loser",
       "market": "futures"
     }
   ]
