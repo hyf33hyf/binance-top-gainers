@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "lastUpdate": "2026-12-29T04:00:55.711Z",
+    "lastUpdate": "2026-12-30T09:26:28.025Z",
     "topN": 5,
     "quote": "USDT"
   },
@@ -10297,6 +10297,98 @@
       "pct": -11.81,
       "price": 0.15991,
       "firstSeen": "12:00:55",
+      "rank": 5,
+      "type": "loser",
+      "market": "futures"
+    }
+  ],
+  "2026-12-30": [
+    {
+      "symbol": "MAGMAUSDT",
+      "pct": 285.4,
+      "price": 4.36505,
+      "firstSeen": "17:26:28",
+      "rank": 1,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "BANANAUSDT",
+      "pct": 80.19,
+      "price": 5.276,
+      "firstSeen": "17:26:28",
+      "rank": 2,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "AIOUSDT",
+      "pct": 32.5,
+      "price": 0.02866,
+      "firstSeen": "17:26:28",
+      "rank": 3,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "YBUSDT",
+      "pct": 27.18,
+      "price": 0.06522,
+      "firstSeen": "17:26:28",
+      "rank": 4,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "BANUSDT",
+      "pct": 26.5,
+      "price": 0.09266,
+      "firstSeen": "17:26:28",
+      "rank": 5,
+      "type": "gainer",
+      "market": "futures"
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "pct": -49.75,
+      "price": 0.02248,
+      "firstSeen": "17:26:28",
+      "rank": 1,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "TRUSTUSDT",
+      "pct": -24.84,
+      "price": 0.07128,
+      "firstSeen": "17:26:28",
+      "rank": 2,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "FFUSDT",
+      "pct": -21.86,
+      "price": 0.02417,
+      "firstSeen": "17:26:28",
+      "rank": 3,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "BANKUSDT",
+      "pct": -21.23,
+      "price": 0.0171,
+      "firstSeen": "17:26:28",
+      "rank": 4,
+      "type": "loser",
+      "market": "futures"
+    },
+    {
+      "symbol": "ARIAUSDT",
+      "pct": -16.15,
+      "price": 0.13428,
+      "firstSeen": "17:26:28",
       "rank": 5,
       "type": "loser",
       "market": "futures"
